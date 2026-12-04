@@ -28,3 +28,7 @@ Once the application is running, you can access it via your web browser. The int
 Enter Your Query: Type in the topic or question you want to research.
 Select Tools: Choose from the available tools to gather information.
 View Reports: After processing, view the structured report generated.
+
+
+demo
+https://github.com/user-attachments/assets/80e2d159-b75f-473b-84dd-fc8f30910da0
